@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.1.9](https://github.com/RockefellerArchiveCenter/rac_es/compare/rac-es-v1.1.8...rac-es-v1.1.9) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([f904457](https://github.com/RockefellerArchiveCenter/rac_es/commit/f904457c36c5fade5f723b30d9e4692ae3977b28))
+* **deps:** Scheduled dependency updates ([ab3a437](https://github.com/RockefellerArchiveCenter/rac_es/commit/ab3a4375934921647138d90a2bbbbe91e46aa426))
+* update python versions in workflows ([ea03178](https://github.com/RockefellerArchiveCenter/rac_es/commit/ea03178061e0702afc5ee2aa3e1d15500285667b))
+* update test workflow ([6be90cc](https://github.com/RockefellerArchiveCenter/rac_es/commit/6be90cc4671a423910ae6471080d419ef66cde29))
+
 ## [1.1.8](https://github.com/RockefellerArchiveCenter/rac_es/compare/rac-es-v1.1.7...rac-es-v1.1.8) (2026-11-02)
 
 
