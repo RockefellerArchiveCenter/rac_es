@@ -1,7 +1,8 @@
 name: Python full suite (pip-compile, autoupdate, and tests) dependencies
+
 on:
   schedule:
-    - cron:  '0 0 1 * *'
+    - cron: '0 0 1 * *'
   workflow_dispatch:
 
 permissions:
@@ -11,5 +12,7 @@ permissions:
 jobs:
   automatic-release:
     uses: RockefellerArchiveCenter/.github/.github/workflows/python-full-suite-dependencies.yml@base
+    with:
+      python-version: "3.11"
     secrets:
       ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
