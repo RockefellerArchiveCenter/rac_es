@@ -1,4 +1,4 @@
-cachetools==8.0.4
+cachetools==8.0.5
     # via tox
 certifi==2026.11.20
     # via requests
@@ -6,31 +6,31 @@ charset-normalizer==3.5.3
     # via requests
 colorama==0.4.6
     # via tox
-distlib==0.4.4
+distlib==0.4.5
     # via virtualenv
 docker==7.2.0
     # via tox-docker
-filelock==4.3.2
+filelock==4.7.0
     # via
     #   python-discovery
     #   tox
     #   virtualenv
-idna==3.20
+idna==3.22
     # via requests
 packaging==26.4
     # via
     #   pyproject-api
     #   tox
     #   virtualenv
-platformdirs==4.14.9
+platformdirs==4.16.0
     # via
     #   tox
     #   virtualenv
 pluggy==1.7.0
     # via tox
-pyproject-api==1.12.6
+pyproject-api==1.14.2
     # via tox
-python-discovery==1.9.9
+python-discovery==1.9.16
     # via
     #   tox
     #   virtualenv
@@ -38,7 +38,7 @@ requests==2.34.2
     # via docker
 tomli-w==1.2.0
     # via tox
-tox==4.67.17
+tox==4.71.1
     # via
     #   -r test_requirements.in
     #   tox-docker
@@ -46,9 +46,9 @@ tox-docker==5.0.0
     # via -r test_requirements.in
 typing-extensions==4.16.0
     # via tox
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   docker
     #   requests
-virtualenv==21.15.14
+virtualenv==21.19.0
     # via tox
